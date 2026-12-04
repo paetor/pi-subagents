@@ -3,6 +3,6 @@
   "kind": "subagents",
   "repository": "paetor/pi-subagents",
   "upstream": "nicobailon/pi-subagents",
-  "upstreamVersion": "0.89.1",
-  "upstreamBase": "533033f0e906e85fdb0e909ce27a7c499ffb6485"
+  "upstreamVersion": "0.90.0",
+  "upstreamBase": "f8248a7d0851df3dec8313764bd0be89d261003d"
 }
